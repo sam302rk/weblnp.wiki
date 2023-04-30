@@ -23,9 +23,42 @@ Even considering there's already the Help Command, here's a list with all comman
 Not all commands might work on all scripts the same or even at all, so this list tries to specify differences and details about them.
 
 ### Help
+- Syntax: `weblnp help`
 - Displays a list with commands supported by the pipeline-script used.
 - Works everywhere.
 - Only requires `/meta/header.txt` to work.
+
+### License
+- Syntax: `weblnp license`
+- Displays the license of WebLNP
+- Works everywhere.
+- Only requires `/LICENSE` to work.
+
+### Serve
+- Syntax: `weblnp serve`
+- Starts a HTTP server running on `localhost:8000` used to test WebLNP locally.
+- Works everywhere.
+- The Batch script asks for a python binary to use. This might get implemented on the remaining scripts.
+- Requires Python 3 and the Python Module `http.server`
+
+### Sort
+- Syntax: `weblnp sort`
+- Runs the script `/kml/sort.py`.<br>
+  It creates for every `*.kml`-File inside the `/kml/`-Directory a folder with the file's name<br>
+  and moves the to `main.kml` renamed file into it.
+- Works everywhere.
+- The Batch script asks for a python binary to use. This might get implemented on the remaining scripts.
+- Requires Python 3.
+
+### Reload
+- Syntax: `weblnp reload`
+- When run with Enviroment mode, it rebinds the command. When run using the Bash script it enables Enviroment mode.
+- Only works with the Bash script and the Enviroment mode. It's not implemented in the Batch script.
+
+### Exit
+- Syntax: `weblnp exit`
+- Tries to exit the Enviroment mode. Works via the Bash script and the Enviroment mode.
+- Does not work with the Batch script.
 
 # Enviroment mode
 
