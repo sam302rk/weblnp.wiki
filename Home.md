@@ -4,5 +4,5 @@ Welcome to the WebLNP wiki!
 - soon:tm:
 
 ### Articles for developers
-- [Pipeline](/Pipeline): Introduction, Usage and Enviroment mode
-- [Tutorials](/Tutorials)
+- [Pipeline](./Pipeline): Introduction, Usage and Enviroment mode
+- [Tutorials](./Tutorials)
