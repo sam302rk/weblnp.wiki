@@ -13,8 +13,19 @@ To view a list with available commands, just run the `help` command using your p
 > **Example**<br/>
 > Running help using the enviroment mode inside bash:<br>
 > ```
+> # The "enviroment-format" is the default format used in documentation.
+> # Just replace `weblnp` with the right command specified for your operating system.
 > $ weblnp help
 > ```
+
+## Commands
+Even considering there's already the Help Command, here's a list with all commands supported by the WebLNP Pipeline.
+Not all commands might work on all scripts the same or even at all, so this list tries to specify differences and details about them.
+
+### Help
+- Displays a list with commands supported by the pipeline-script used.
+- Works everywhere.
+- Only requires `/meta/header.txt` to work.
 
 # Enviroment mode
 
