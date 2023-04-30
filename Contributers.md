@@ -1,0 +1,33 @@
+Thank you so much to every contributer. Without you all, this wouldn't be possible.
+
+# KML-Data
+- `Augsburg/main` Ebou B.
+- `Baden-Baden/main` Ebou B.
+- `Berlin/S-Bahn` Ebou B.
+- `Berlin/Strassenbahn` Ebou B.
+- `Berlin/U-Bahn` Ebou B.
+- `Braunschweig/Bus` Justin O.
+- `Braunschweig/Strassenbahn` Ebou B.
+- `Bremen/main` Ebou B.
+- `Darmstadt/main` Ebou B.
+- `Enzkreis/main` Ebou B.
+- `Frankfurt/main` Ebou B.
+- `Freiburg/main` Ebou B.
+- `Heidelberg/main` Ebou B.
+- `Heilbronn/main` Ebou B.
+- `Karlsruhe/1989` Ebou B.
+- `Karlsruhe/1997` Ebou B.
+- `Karlsruhe/2002` Ebou B.
+- `Karlsruhe/2004` Ebou B.
+- `Karlsruhe/2012` Ebou B.
+- `Karlsruhe/2018` Ebou B.
+- `Karlsruhe/2021` Ebou B.
+- `Karlsruhe/2023` Ebou B.
+- `Kassel/main` Ebou B.
+- `Konstanz/main` Ebou B.
+- `Ludwigsburg/main` Ebou B.
+- `/main` Ebou B.
+- `/main` Ebou B.
+- `/main` Ebou B.
+- `/main` Ebou B.
+- `/main` Ebou B.
