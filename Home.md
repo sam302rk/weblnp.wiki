@@ -4,6 +4,7 @@ Welcome to the WebLNP wiki!
 Comming soon!
 
 ### Articles for developers
-- [Pipeline](/samuel-302/weblnp/wiki/Pipeline) — Introduction, Usage and Enviroment mode
-- [Tutorials](/samuel-302/weblnp/wiki/Tutorials)
-- [Network Editor](/samuel-302/weblnp/wiki/Network-Editor) — Overview and Usage
+- [Pipeline](/sam302rk/weblnp/wiki/Pipeline) — Introduction, Usage and Enviroment mode
+- [Tutorials](/sam302rk/weblnp/wiki/Tutorials)
+- [Metadata](/sam302rk/weblnp/wiki/Metadata) — Template and Usage
+- [Network Editor](/sam302rk/weblnp/wiki/Network-Editor) — Overview and Usage
